@@ -6,7 +6,6 @@ import StatusCard from "@/components/StatusCard.jsx";
 const Index = () => {
   const [records, setRecords] = useState([]);
 
-  // Load records from localStorage on mount
   useEffect(() => {
     const savedRecords = localStorage.getItem('attendanceRecords');
     if (savedRecords) {
